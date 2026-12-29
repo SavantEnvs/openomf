@@ -1,0 +1,8 @@
+project: savantenvs/openomf
+target: fuzz_pic
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_pic/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_pic
+    libfuzzer: true

@@ -1,0 +1,8 @@
+project: savantenvs/openomf
+target: fuzz_score
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_score/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_score
+    libfuzzer: true
